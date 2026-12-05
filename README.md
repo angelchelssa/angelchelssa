@@ -49,7 +49,7 @@ graph LR
 
 <!-- TECH-STACK:START -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,cpp,java,dart,html,swift,css,c,py,bash,kotlin,git,github" />
+  <img src="https://skillicons.dev/icons?i=dart,php,cpp,js,java,html,swift,c,css,py,kotlin,bash,git,github" />
 </p>
 <!-- TECH-STACK:END -->
 
